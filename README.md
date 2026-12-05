@@ -1,7 +1,6 @@
 # Hi, I'm Anthony 👋
 
-Cybersecurity student and home-lab tinkerer. I build with Grok every day.
-
+I'm Anthony Jackson, a cybersecurity student at the University of Southern Maine. I use Grok every day as a team of specialist bots in my home lab. They help with defensive work on Kali Linux, keep their own configuration backed up, and even co-pilot tools like EVE Online. I use Grok / Grok bots daily as well as Local AI models and I think of something new almost weekly. 
 ## What I'm working on
 
 - 🤖 **[grok-bot-crew](https://github.com/valero73/grok-bot-crew)**: how I run a team of specialist Grok Bots as a defensive cybersecurity crew (roles, routing, guardrails, reusable skills).
